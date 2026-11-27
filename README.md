@@ -16,4 +16,4 @@ I build small, useful software: cloud data tools, web apps and AI-assisted syste
 | [opportunity-scout](https://github.com/Tiioc/opportunity-scout) | Idea engine that researches software ideas live on the web, red-teams them and keeps only the survivors. | Node.js, Claude API |
 
 #### Find me
-[X @tedock_tools](https://x.com/tedock_tools) · [dev.to/tedock](https://dev.to/tedock) · [tedock on Apify](https://apify.com/tedock)
+[LinkedIn](https://www.linkedin.com/in/tdbunn) · [X @tedock_tools](https://x.com/tedock_tools) · [dev.to/tedock](https://dev.to/tedock) · [tedock on Apify](https://apify.com/tedock)
