@@ -2,7 +2,7 @@
 
 I build small, useful software: cloud data tools, web apps and AI-assisted systems. Seattle area.
 
-**Now:** [tedock](https://tedock.netlify.app) — cloud tools on the Apify Store that turn documents and audio into clean text and data (Documents to Markdown, audio transcription).
+**Now:** [tedock](https://tedock.netlify.app/?ref=github) — cloud tools on the Apify Store that turn documents and audio into clean text and data (Documents to Markdown, audio transcription).
 
 **Portfolio:** [tylerbunn.netlify.app](https://tylerbunn.netlify.app)
 
