@@ -2,7 +2,7 @@
 
 I build small, useful software: cloud data tools, web apps and AI-assisted systems. Seattle area.
 
-**Now:** [tedock](https://tedock.netlify.app/?ref=github) — cloud tools on the Apify Store that turn documents and audio into clean text and data (Documents to Markdown, audio transcription).
+**Now:** [tedock](https://tedock.netlify.app/?ref=github), small pay-per-use tools on the Apify Store that turn documents and audio into clean text and data. Try them: [Documents to Markdown](https://apify.com/tedock/doc-to-markdown) · [Audio & Video Transcriber](https://apify.com/tedock/transcribe-audio)
 
 **Portfolio:** [tylerbunn.netlify.app](https://tylerbunn.netlify.app)
 
@@ -16,4 +16,4 @@ I build small, useful software: cloud data tools, web apps and AI-assisted syste
 | [opportunity-scout](https://github.com/Tiioc/opportunity-scout) | Idea engine that researches software ideas live on the web, red-teams them and keeps only the survivors. | Node.js, Claude API |
 
 #### Find me
-[LinkedIn](https://www.linkedin.com/in/tdbunn) · [X @tedock_tools](https://x.com/tedock_tools) · [dev.to/tedock](https://dev.to/tedock) · [tedock on Apify](https://apify.com/tedock)
+[LinkedIn](https://www.linkedin.com/in/tdbunn/) · [X @tedock_tools](https://x.com/tedock_tools) · [dev.to/tedock](https://dev.to/tedock) · [tedock on Apify](https://apify.com/tedock) · [All links](https://tedock.netlify.app/?ref=github)
